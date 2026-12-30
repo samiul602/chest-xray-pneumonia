@@ -1,5 +1,6 @@
 data/
-models/
 __pycache__/
 .ipynb_checkpoints/
-*.pt
+models/*
+!models/resnet18_head_v2.pt
+!models/resnet18_ft_v2.pt
