@@ -4,6 +4,8 @@ A learning project: classify chest X-rays as NORMAL or PNEUMONIA with a small CN
 
 > **Not a medical tool.** This is an educational experiment. The models are not validated for any clinical use.
 
+**Live demo:** [chest-xray-pneumonia-test.streamlit.app](https://chest-xray-pneumonia-test.streamlit.app/) (upload an X-ray and compare two models; the app may take a moment to wake up if it has been idle).
+
 ## Dataset
 
 [Chest X-Ray Images (Pneumonia)](https://www.kaggle.com/paultimothymooney/chest-xray-pneumonia) from Kaggle (download it yourself; it is not in this repo).
@@ -44,7 +46,13 @@ cd chest-xray
 jupyter notebook
 ```
 
-Run `01_*.ipynb` first, then `02_transfer_learning.ipynb`. Training runs on CPU: expect roughly 4 to 6 minutes per epoch for the SmallCNN and the frozen ResNet, and longer when fine-tuning.
+Run `01_*.ipynb` first, then `02_transfer_learning.ipynb`. To try the demo app locally (needs the trained `.pt` files in `models/`):
+
+```bash
+streamlit run app.py
+```
+
+ Training runs on CPU: expect roughly 4 to 6 minutes per epoch for the SmallCNN and the frozen ResNet, and longer when fine-tuning.
 
 ## Method
 
